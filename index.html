@@ -1,81 +1,222 @@
 <!DOCTYPE html>
-<html>
+<html lang="en" data-theme="dark">
 <head>
-<title>Varisht Ghedia</title>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-<link rel="icon" href="./images/favicon/favicon.png" type="image/png">
-<link rel="icon" href="./images/favicon/favicon.svg" type="image/svg+xml" sizes="any">
-<link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
-<link rel="stylesheet/less" type="text/css" href="css/slider_style.less">
-<link rel="stylesheet" href="css/styles.css">
-<style>
-    /* Add styles here */
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Varisht Ghedia</title>
+  <meta name="description" content="Varisht 'Senpai' Ghedia — links, projects, and a hidden space for the curious.">
+  <meta property="og:title" content="Varisht 'Senpai' Ghedia">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/favicon/favicon.svg" type="image/x-icon">
 </head>
 <body>
-    <script src="https://cdn.jsdelivr.net/npm/jquery@3.4.1/dist/jquery.min.js" integrity="sha256-CSXorXvZcTkaix6Yvo6HppcZGetbYMGWSFlBw8HfCJo=" crossorigin="anonymous"></script>
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
-    <script src="script/less.min.js"></script>
-    <script src="script/particles.min.js"></script>
-    <script src="script/script.js"></script>
-    <script src="script/typewriter.js"></script>
 
-    <div id="particles-js"></div>
-    <section class="about-me">
-        <div class="main-content container no-gutters">
-            <div class="row">
-                    <div class="body-card col-md-6">
-                        <div class="body-content">
-                                <h1 class="header">Hi! I'm Varisht</h1>
-                                <h2 class="subtitle">The <span class="txt-rotate" data-period="1500"
-                                    data-rotate='["Python","Automation","AI","Machine Learning","Designing"]'></span> Guy!</h2>
-                                <p>
-                                    <ul class="links">
-                                        <li class="items"><a href="https://github.com/varishtsg/" target="_blank">Github</a></li>
-                                        <li class="items"><a href="https://blog.varisht.dev/">Blog</a></li>
-                                        <li class="items"><a href="mailto:contactme@varisht.dev" target="_blank">Mail</a></li>
-                                        <li class="items"><a href="https://matrix.to/#/@senpaidev:varisht.dev" target="_blank">Matrix</a></li>
-                                    </ul>
-                                </p>
-                        </div>                   
-                    </div>
-                    <div class="col-md-6" style="padding: 0">
-                        <!-- Insert profile picture here! -->
-                        <div class="profile"></div>
-                    </div>
+<!-- NAV -->
+<nav>
+  <div class="inner">
+    <a href="/" class="nav-logo">
+      <span class="nav-logo-bracket">[</span>varisht.dev<span class="nav-logo-bracket">]</span>
+    </a>
+    <div class="nav-right">
+      <span class="nav-signal">
+        <span class="sig-dot"></span>
+        SIG&nbsp;LIVE
+      </span>
+      <button class="theme-toggle" data-theme-toggle aria-label="Toggle theme"></button>
+    </div>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container">
+
+      <div class="coord-badge">
+        <span><span class="c-label">LAT</span>&nbsp;18.9667°N</span>
+        <span><span class="c-label">LON</span>&nbsp;72.8333°E</span>
+        <span><span class="c-label">ALT</span>&nbsp;14m MSL</span>
+      </div>
+
+      <h1 class="hero-name">Varisht <span class="alias">"Senpai"</span> Ghedia</h1>
+
+      <div class="hero-body">
+        <div class="hero-left">
+          <p class="hero-tagline">
+            <!-- ↑ Edit this tagline -->
+            Explorer of the intersections of cultures, code, and curiosity. 
+          </p>
+          <div class="telemetry" role="status" aria-label="Status telemetry">
+            <div class="telem-item">
+              <span class="telem-label">Status</span>
+              <span class="telem-value">ONLINE</span>
             </div>
+            <div class="telem-item">
+              <span class="telem-label">Mode</span>
+              <span class="telem-value">BUILD</span>
+            </div>
+            <div class="telem-item">
+              <span class="telem-label">Location</span>
+              <span class="telem-value">MUMBAI</span>
+            </div>
+            <div class="telem-item">
+              <span class="telem-label">TZ</span>
+              <span class="telem-value">UTC+5:30</span>
+            </div>
+          </div>
         </div>
-    </section>
 
-<!--     <section id = "badges">
-        <div class="container-fluid content-card">
-            <div class="row">
-                <div class="col">
-                    <h1 align="center">Badges</h1>
-                </div>
-            </div>
-            <div class="row justify-content-center badge-list">
-                <div class="col" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="ef235fbb-3c4e-4ef2-a1d3-d5051917df51" data-share-badge-host="https://www.youracclaim.com"></div><script type="text/javascript" async src="//cdn.youracclaim.com/assets/utilities/embed.js"></script>
-
-                <div class="col" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="dfb419a2-1f33-43f5-8193-b379a658239c" data-share-badge-host="https://www.youracclaim.com"></div><script type="text/javascript" async src="//cdn.youracclaim.com/assets/utilities/embed.js"></script>
-            
-                <div class="col" data-iframe-width="150" data-iframe-height="270" data-share-badge-id="c7733d1b-6444-41a7-be6b-c760bcc7636f" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
-            </div>
+        <div class="radar-wrap" aria-hidden="true">
+          <canvas id="radar-canvas" width="240" height="240"></canvas>
+          <span class="radar-label">GROUND STATION ACTIVE</span>
         </div>
-    </section> -->
+      </div>
 
-    <section id="footer">
-        <div class="container footer-card">
-            <div class="row">
-                <div class="col">
-                    <h6 align="center" style="color: white">Designed by Varisht Ghedia</h6>
-                </div>
-            </div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section class="section" aria-label="Links">
+    <div class="container">
+      <div class="section-head">
+        <span class="section-comment"><span class="kw">//</span> data_feeds</span>
+      </div>
+      <nav class="links-grid" aria-label="Social and contact links">
+
+        <a href="https://github.com/varishtsg" target="_blank" rel="noopener noreferrer" class="link-card fade-in">
+          <span class="ch-num">CH_01</span>
+          <div class="link-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.477 2 12c0 4.42 2.865 8.164 6.839 9.489.5.092.682-.217.682-.482 0-.237-.008-.866-.013-1.7-2.782.603-3.369-1.342-3.369-1.342-.454-1.155-1.11-1.462-1.11-1.462-.908-.62.069-.608.069-.608 1.003.07 1.531 1.03 1.531 1.03.892 1.529 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.11-4.555-4.943 0-1.091.39-1.984 1.029-2.683-.103-.253-.446-1.27.098-2.647 0 0 .84-.269 2.75 1.025A9.578 9.578 0 0 1 12 6.836c.85.004 1.705.115 2.504.337 1.909-1.294 2.747-1.025 2.747-1.025.546 1.377.202 2.394.1 2.647.64.699 1.028 1.592 1.028 2.683 0 3.842-2.339 4.687-4.566 4.935.359.309.678.919.678 1.852 0 1.336-.012 2.415-.012 2.743 0 .267.18.578.688.48C19.138 20.161 22 16.416 22 12c0-5.523-4.477-10-10-10z"/></svg>
+          </div>
+          <div class="link-content">
+            <div class="link-title">GitHub</div>
+            <div class="link-desc">code / projects / open-source</div>
+          </div>
+          <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://linkedin.com/in/varishtg" target="_blank" rel="noopener noreferrer" class="link-card fade-in">
+          <span class="ch-num">CH_02</span>
+          <div class="link-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6zM2 9h4v12H2zm2-4a2 2 0 1 1 0-4 2 2 0 0 1 0 4z"/></svg>
+          </div>
+          <div class="link-content">
+            <div class="link-title">LinkedIn</div>
+            <div class="link-desc">professional / network</div>
+          </div>
+          <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="https://blog.varisht.dev" target="_blank" rel="noopener noreferrer" class="link-card fade-in">
+          <span class="ch-num">CH_03</span>
+          <div class="link-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+          </div>
+          <div class="link-content">
+            <div class="link-title">Blog</div>
+            <div class="link-desc">writing / ideas / observations</div>
+          </div>
+          <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+        <a href="mailto:contactme@varisht.dev" class="link-card fade-in">
+          <span class="ch-num">CH_04</span>
+          <div class="link-icon" aria-hidden="true">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+          </div>
+          <div class="link-content">
+            <div class="link-title">Email</div>
+            <div class="link-desc">contactme@varisht.dev <span style="font-size: 0.8em; opacity: 0.7;">(click to copy)</span></div>
+          </div>
+          <svg class="link-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M7 17L17 7M17 7H7M17 7v10"/></svg>
+        </a>
+
+      </nav>
+    </div>
+  </section>
+
+  <!-- PUZZLE -->
+  <section class="puzzle-section" aria-label="Restricted access puzzle">
+    <div class="container">
+
+      <div class="access-header">
+        <div class="access-line"></div>
+        <div class="access-badge">
+          <span>ACCESS CONTROL</span>
+          <span class="restricted">⬛ RESTRICTED DATASET</span>
         </div>
-    </section>
-          
-<!-- <script>alert('Random Javascript!');</script> -->
+        <div class="access-line"></div>
+      </div>
+
+      <div class="terminal">
+        <div class="t-bar" aria-hidden="true">
+          <div class="t-dot"></div><div class="t-dot"></div><div class="t-dot"></div>
+          <span class="t-title">secure_vault.sh — bash — 80×24</span>
+        </div>
+        <div class="t-body">
+          <div class="t-line"><span class="p">$</span> <span class="dim">cat /proc/vault/status</span></div>
+          <div class="t-line"><span class="p">→</span> vault_state: <span class="err" id="vault-state">LOCKED</span></div>
+          <div class="t-line"><span class="p">→</span> auth_method: <span class="val">PASSPHRASE_SHA256</span></div>
+          <div class="t-line"><span class="p">→</span> attempts_remaining: <span class="val">∞</span></div>
+          <div class="t-line"><span class="p">$</span> <span class="dim">cat riddle.enc</span></div>
+
+          <div class="riddle-block">
+            <span class="riddle-label">// riddle.enc — decrypted</span>
+            <!--
+              ================================================================
+              TO CHANGE THE PASSPHRASE:
+              1. Choose your secret word (e.g. "mysecret")
+              2. In browser console run:
+                 await crypto.subtle.digest('SHA-256',new TextEncoder().encode("mysecret"))
+                   .then(h=>Array.from(new Uint8Array(h)).map(b=>b.toString(16).padStart(2,'0')).join(''))
+              3. Replace CORRECT_HASH in the <script> below.
+              4. Update the riddle text here.
+              ================================================================
+            -->
+            <p class="riddle-text">
+              I am the rank between student and master.<br>
+              In dojos, in code, in life — I guide, yet still learn.<br>
+              In Japan, in anime, in your own URL — I am already there.<br><br>
+              <em>Decode me.</em>
+            </p>
+          </div>
+
+          <div class="input-row">
+            <span class="t-prompt" aria-hidden="true">$&nbsp;</span>
+            <input type="password" class="code-input" id="code-input"
+                   placeholder="enter_passphrase..." autocomplete="off" spellcheck="false"
+                   aria-label="Passphrase input">
+            <button class="unlock-btn" id="unlock-btn">UNLOCK</button>
+          </div>
+          <div class="t-feedback" id="t-feedback" aria-live="polite">_ awaiting input</div>
+        </div>
+      </div>
+
+      <!-- INNER CIRCLE: content is AES-256-GCM encrypted — empty until decrypted at runtime -->
+      <div id="inner-circle" role="region" aria-label="Unlocked inner circle"></div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <span class="footer-text">© 2026 varisht_ghedia</span>
+    <span class="footer-text">hosted_on: github_pages | built_with: hopes and dreams</span>
+  </div>
+</footer>
+
+<canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+<script src="script/main.js" defer></script>
 </body>
 </html>
